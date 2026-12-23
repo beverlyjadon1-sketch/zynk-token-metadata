@@ -1,1 +1,7 @@
-
+{
+  "name": "ZYNK",
+  "symbol": "ZYNK",
+  "description": "A digital movement challenging the traditional system.",
+  "image": "https://raw.githubusercontent.com/beverlyjadon1-sketch/zynk-token-metadata/main/zynk-logo.png",
+  "seller_fee_basis_points": 0
+}
